@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #a66f55;
+  outline-offset: 3px;
+}
